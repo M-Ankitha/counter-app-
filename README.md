@@ -1,2 +1,59 @@
-# counter-app
-A simple React TypeScript application that increments the value upon button click
+# Counter App
+
+A simple React + TypeScript counter application.
+
+## Prerequisites
+
+- Node.js (recommended version 16 or newer)
+- npm (Node package manager)
+
+## Install dependencies
+
+From the project root:
+
+```bash
+cd c:\Users\counter-app
+npm install
+```
+
+## Run the app in development mode
+
+Start the local development server:
+
+```bash
+npm start
+```
+
+Open `http://localhost:3000` in your browser. The app will reload automatically when you edit source files.
+
+## Build for production
+
+Create an optimized production build:
+
+```bash
+npm run build
+```
+
+The output will be written to the `build/` folder.
+
+## Test (optional)
+
+Run the test runner:
+
+```bash
+npm test
+```
+
+## Project structure
+
+- `src/` – application source code
+- `public/` – static assets and HTML template
+- `package.json` – project metadata and scripts
+- `tsconfig.json` – TypeScript configuration
+
+## Notes
+
+- This app uses `react-scripts` from Create React App.
+- If you run into dependency issues, remove `node_modules` and reinstall with `npm install`.
+'@
+
