@@ -12,8 +12,8 @@ A simple React + TypeScript counter application.
 From the project root:
 
 ```bash
-cd c:\Users\counter-app
-npm install
+npx create-react-app counter-app --template typescript
+npm install @chakra-ui/react@2 @emotion/react @emotion/styled framer-motion 
 ```
 
 ## Run the app in development mode
