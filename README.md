@@ -51,6 +51,11 @@ npm test
 - `package.json` – project metadata and scripts
 - `tsconfig.json` – TypeScript configuration
 
+## Deployment
+
+- Counter app is hosted on Netlify
+- Link: https://ankitha-counter-app.netlify.app/
+
 ## Notes
 
 - This app uses `react-scripts` from Create React App.
