@@ -28,7 +28,7 @@ Open `http://localhost:3000` in your browser. The app will reload automatically 
 
 ## Build for production
 
-Create an optimized production build:
+Create an optimised production build:
 
 ```bash
 npm run build
@@ -55,5 +55,20 @@ npm test
 
 - This app uses `react-scripts` from Create React App.
 - If you run into dependency issues, remove `node_modules` and reinstall with `npm install`.
-'@
+
+## Screenshots
+```bash
+npm start
+```
+<img width="770" height="634" alt="image" src="https://github.com/user-attachments/assets/f04f9ad4-8c43-4408-b030-f95e6e3cf011" />
+
+
+
+Upon clicking the "increment" button, a toast notification pop-up is shown. In the screenshot below, the user clicks the button 5 times 
+
+
+
+<img width="766" height="629" alt="image" src="https://github.com/user-attachments/assets/941b7527-8e3a-4aa7-9ba7-4050def0f906" />
+
+
 
