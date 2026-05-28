@@ -23,10 +23,12 @@ export default function Counter() {
 
   return (
     <div style={styles.wrapper}>
+        <div>
       <div style={styles.counterRow}>
         <span style={styles.label}>
-          Current count
+          Current count : {count}
         </span>
+        </div>
 
         <AnimatePresence mode="wait">
           <motion.span key={count}
@@ -68,13 +70,13 @@ const styles: Record<string, React.CSSProperties> = {
   wrapper: {
     background: "rgba(255,255,255,0.03)",
     border: "1px solid rgba(255,255,255,0.08)",
-    padding: "48px",
+    padding: "28px 48px",
     borderRadius: "28px",
     backdropFilter: "blur(12px)",
     boxShadow: "0 20px 60px rgba(0,0,0,0.35)",
     display: "flex",
     flexDirection: "column",
-    gap: "32px",
+    gap: "1px",
     alignItems: "center",
   },
 
@@ -85,8 +87,8 @@ const styles: Record<string, React.CSSProperties> = {
   },
 
   label: {
-    fontSize: "28px",
-    color: "rgba(255,255,255,0.8)",
+    fontSize: "23px",
+    color: "rgba(255,255,255,0.8)"
   },
 
   count: {
@@ -101,7 +103,7 @@ const styles: Record<string, React.CSSProperties> = {
     color: "#000",
     padding: "16px 36px",
     borderRadius: "14px",
-    fontSize: "18px",
+    fontSize: "16px",
     fontWeight: 700,
     transition: "0.2s",
     boxShadow: "0 10px 30px rgba(116,200,152,0.3)",
