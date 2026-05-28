@@ -65,15 +65,16 @@ npm test
 ```bash
 npm start
 ```
-<img width="770" height="634" alt="image" src="https://github.com/user-attachments/assets/f04f9ad4-8c43-4408-b030-f95e6e3cf011" />
+<img width="765" height="631" alt="image" src="https://github.com/user-attachments/assets/32792e28-28a7-4c34-97ff-1016feb1dfed" />
 
 
 
-Upon clicking the "increment" button, a toast notification pop-up is shown. In the screenshot below, the user clicks the button 5 times 
+Upon clicking the "increment" button, a toast notification appears. In the screenshot below, the user clicks the button 5 times 
 
 
 
-<img width="766" height="629" alt="image" src="https://github.com/user-attachments/assets/941b7527-8e3a-4aa7-9ba7-4050def0f906" />
+<img width="764" height="628" alt="image" src="https://github.com/user-attachments/assets/c3b787de-e88a-4845-bfdf-4a4eec4cb3cc" />
+
 
 
 
