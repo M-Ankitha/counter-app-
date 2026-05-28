@@ -1,2 +1,2 @@
-# counter-app-
-A simple react typescript application that increments the value upon button click
+# counter-app
+A simple React TypeScript application that increments the value upon button click
